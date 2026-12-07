@@ -1,7 +1,7 @@
 require('module-alias/register');
 const tracer = require('dd-trace').init({
   logInjection: true,
-  profiling: true,
+  // profiling: true, // disabled: dd-trace profiler caused a memory leak
   runtimeMetrics: true,
 });
 const { logger } = require('@/helpers');
