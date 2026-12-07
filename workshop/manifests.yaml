@@ -123,6 +123,9 @@ spec:
             value: "${DD_VERSION}"
           - name: DD_ENV
             value: "${DD_ENV}"
+          - name: DATAKIT_LOGS_CONFIG
+            value: >-
+              [{"source":"idurar-backend-og","service":"idurar-backend-og"}]
       imagePullSecrets:
       - name: ${IMAGE_PULL_SECRET}
 

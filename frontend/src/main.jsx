@@ -5,7 +5,7 @@ import RootApp from './RootApp';
 // RUM initialization
 import { datafluxRum } from '@cloudcare/browser-rum';
 datafluxRum.init({
-    applicationId: 'idurar',
+    applicationId: 'idurar_og',
     site: 'https://id1-rum-openway.truewatch.com',
     clientToken: '6668ea09d4fa40exxxxxxx',
     env: 'dev',
