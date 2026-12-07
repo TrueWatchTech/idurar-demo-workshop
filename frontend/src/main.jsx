@@ -10,7 +10,7 @@ datafluxRum.init({
     clientToken: '6668ea09d4fa40exxxxxxx',
     env: 'dev',
     version: '1.0.0',
-    service: 'browser',
+    service: 'idurar-frontend',
     sessionSampleRate: 100,
     sessionReplaySampleRate: 100,
     compressIntakeRequests: true,
